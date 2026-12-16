@@ -1,0 +1,131 @@
+{
+  "title": "The Dare - Part 1",
+  "cast": {
+    "nar": {
+      "name": "Narrator",
+      "color": "#ffffff"
+    },
+    "jess": {
+      "name": "Jess",
+      "color": "#ff9ec0"
+    },
+    "milo": {
+      "name": "Milo",
+      "color": "#9df0a8"
+    }
+  },
+  "voices": {
+    "en": {
+      "engine": "edge",
+      "cast": {
+        "nar": {
+          "voice": "en-US-AndrewNeural",
+          "rate": "-4%"
+        },
+        "jess": {
+          "voice": "en-US-AvaNeural",
+          "rate": "+6%"
+        },
+        "milo": {
+          "voice": "en-US-BrianNeural",
+          "rate": "+10%"
+        }
+      }
+    }
+  },
+  "gap": 0.16,
+  "tail": 0.2,
+  "beats": [
+    {
+      "key": "hook",
+      "who": "milo",
+      "en": "Wait. Did you hear that?"
+    },
+    {
+      "key": "slam",
+      "hold": 1.5,
+      "gap": 0.0
+    },
+    {
+      "key": "ctx",
+      "who": "nar",
+      "en": "Midnight. The old Kessler School. Jess bet you fifty bucks you couldn't last one hour in here."
+    },
+    {
+      "key": "jess1",
+      "who": "jess",
+      "en": "Relax. Old buildings make noise. We film the music room, then we're out."
+    },
+    {
+      "key": "walk",
+      "hold": 1.9,
+      "gap": 0.0
+    },
+    {
+      "key": "milo2",
+      "who": "milo",
+      "en": "Then why is that locker open? It was closed when we came in."
+    },
+    {
+      "key": "reach",
+      "hold": 1.7,
+      "gap": 0.0
+    },
+    {
+      "key": "jess2",
+      "who": "jess",
+      "en": "That's... us. Someone took that five minutes ago."
+    },
+    {
+      "key": "milo3",
+      "who": "milo",
+      "en": "Nope. I'm done. I am so done."
+    },
+    {
+      "key": "piano",
+      "hold": 1.6,
+      "gap": 0.0
+    },
+    {
+      "key": "nar2",
+      "who": "nar",
+      "en": "Then the music started. And your flashlight started to die."
+    },
+    {
+      "key": "jess3",
+      "who": "jess",
+      "en": "Okay. We run for the exit... or we find out who's playing."
+    },
+    {
+      "key": "choice",
+      "hold": 3.6,
+      "gap": 0.0
+    }
+  ],
+  "text": {
+    "title": {
+      "en": "you took the dare"
+    },
+    "part": {
+      "en": "The Dare"
+    },
+    "meterHR": {
+      "en": "Heart rate"
+    },
+    "meterBat": {
+      "en": "Flashlight"
+    },
+    "q": {
+      "en": "What do you do?"
+    },
+    "a": {
+      "en": "Run for the exit"
+    },
+    "b": {
+      "en": "Find who's playing"
+    },
+    "foot": {
+      "en": "Comment 1 or 2<br>Most likes decide Part 2"
+    }
+  }
+}
