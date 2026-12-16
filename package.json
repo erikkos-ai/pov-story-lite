@@ -1,0 +1,1 @@
+{"name":"pov-story","version":"1.0.0","private":true,"type":"module","description":"You build it, it breaks, you fix it: cut-away engineering explainer Shorts in any language.","dependencies":{"playwright":"^1.65.2","three":"^0.187.0"}}
